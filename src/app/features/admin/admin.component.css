@@ -1,0 +1,223 @@
+/* ===============================
+   Global Layout
+   =============================== */
+
+.main {
+  display: flex;
+  gap: 26px;
+  padding: 28px 36px;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  font-family: "Georgia", "Times New Roman", serif;
+  box-sizing: border-box;
+  color: #222;
+}
+
+/* ===============================
+   Columns
+   =============================== */
+
+.left {
+  width: 35%;
+  padding-right: 28px;
+  border-right: 1px solid #d5d5d5;
+}
+
+.right {
+  width: 65%;
+}
+
+/* ===============================
+   Section Titles
+   =============================== */
+
+.right h3,
+.upload-section h3 {
+  font-size: 18px;
+  font-weight: normal;
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+  color: #222;
+}
+
+/* ===============================
+   Stats Box
+   =============================== */
+
+.stats-box {
+  font-size: 15px;
+  margin-bottom: 48px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.stats-box strong {
+  font-weight: bold;
+}
+
+.stats-box button {
+  margin-left: 14px;
+  font-size: 13px;
+  padding: 6px 12px;
+  border: none;
+  background-color: #222;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.stats-box button:hover {
+  background-color: #000;
+}
+
+/* ===============================
+   Upload Section
+   =============================== */
+
+.upload-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===============================
+   Form Inputs
+   =============================== */
+
+.upload-section input,
+.upload-section textarea {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 9px 11px;
+  border: 1px solid #aaa;
+  background-color: #fff;
+  color: #222;
+}
+
+.upload-section input:focus,
+.upload-section textarea:focus {
+  outline: none;
+  border-color: #555;
+}
+
+.upload-section textarea {
+  resize: none;
+}
+
+/* Placeholder */
+.upload-section input::placeholder,
+.upload-section textarea::placeholder {
+  color: #777;
+  font-style: italic;
+}
+
+/* ===============================
+   Buttons
+   =============================== */
+
+.upload-section button,
+.journal-table button {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 6px 14px;
+  border: none;
+  background-color: #222;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.upload-section button:hover:not(:disabled),
+.journal-table button:hover {
+  background-color: #000;
+  transform: translateY(-1px);
+}
+
+.upload-section button:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   Table Styling
+   =============================== */
+
+.journal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.journal-table th,
+.journal-table td {
+  padding: 9px 11px;
+  text-align: left;
+  border-bottom: 1px solid #d0d0d0;
+  vertical-align: middle;
+}
+
+.journal-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* ===============================
+   Delete Button
+   =============================== */
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #b00000;
+  padding: 4px;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.delete-btn:hover {
+  color: #800000;
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   Progress / Status Text
+   =============================== */
+
+.progress,
+.right p {
+  font-size: 13.5px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* ===============================
+   Logout Button
+   =============================== */
+
+.stats-box button {
+  margin-left: 230px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-family: inherit;
+  background-color: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.stats-box button:hover {
+  background-color: #000;
+  transform: translateY(-1px);
+}
+
+
+/* ===============================
+   Base Reset
+   =============================== */
+
+body {
+  margin: 0;
+}

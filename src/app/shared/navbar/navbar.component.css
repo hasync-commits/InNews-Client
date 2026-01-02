@@ -1,0 +1,119 @@
+/* ============================= */
+/* LOGO SECTION */
+/* ============================= */
+.logo-container {
+  text-align: center;
+  padding: 6px 0 8px 0;
+  background: white;
+}
+
+.logo-container img {
+  height: 40px;
+  display: block;
+  margin: auto;
+
+  margin-bottom:0px ;
+}
+
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+.navbar {
+  background: white;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 9999;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.10);
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0;  /* balanced spacing */
+}
+
+.links {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ============================= */
+/* ALL LINKS (NORMAL + JOURNALS) */
+/* ============================= */
+.links a {
+  position: relative;
+  text-decoration: none;
+  color: #3c3c3c;
+  font-size: 14px;
+  font-weight: 500;
+  text-shadow: 0.5px 0 0 currentColor;
+  padding: 8px 15px;         /* uniform padding */
+  border-radius: 3px;        /* uniform border-radius */
+  transition: all 0.3s ease; /* smooth transition */
+  z-index: 1;
+  display: inline-block;
+}
+
+/* Hover effect for all links */
+.links a:hover {
+  color: #ff0000;
+  transform: translateY(-2px);
+  z-index: 10;
+  cursor: pointer;
+}
+
+/* Underline animation for normal links */
+.links a:not(.journals-link)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0%;
+  height: 3px;
+  background: #ff0000;
+  border-radius: 2px;
+  transition: width 0.3s ease, left 0.3s ease;
+  transform: translateX(-50%);
+  z-index: 0;
+}
+
+.links a:not(.journals-link):hover::after {
+  width: 100%;
+  left: 50%;
+}
+
+/* ============================= */
+/* ACTIVE STATE FOR NORMAL LINKS */
+/* ============================= */
+.links a.active:not(.journals-link) {
+  background-color: #ff0000;
+  transform: translateY(-2px);
+  color: white;
+}
+
+/* ============================= */
+/* JOURNALS LINK SPECIFIC STYLE */
+/* ============================= */
+.links a.journals-link {
+  background-color: #0000ff;
+  color: white;
+  font-weight: 500;
+  border-radius: 8px;         /* unique visual style */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+/* Hover & Active state for Journals */
+.links a.journals-link:hover,
+.links a.journals-link.active {
+  background-color: #ff0000;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
