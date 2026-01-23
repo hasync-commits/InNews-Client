@@ -221,3 +221,156 @@
 body {
   margin: 0;
 }
+
+
+/* =====================================================
+   Large desktops (1440px and up)
+===================================================== */
+@media (min-width: 1440px) {
+  .main {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .left {
+    width: 32%;
+  }
+
+  .right {
+    width: 68%;
+  }
+
+  .journal-table {
+    font-size: 14px;
+  }
+}
+
+/* =====================================================
+   Laptops / desktops (1280px and down)
+===================================================== */
+@media (max-width: 1280px) {
+  .main {
+    padding: 24px 28px;
+  }
+
+  .left {
+    width: 36%;
+    padding-right: 22px;
+  }
+
+  .right {
+    width: 64%;
+  }
+
+  .stats-box button {
+    margin-left: 140px;
+  }
+}
+
+/* =====================================================
+   Tablets landscape (1024px and down)
+===================================================== */
+@media (max-width: 1024px) {
+  .main {
+    gap: 22px;
+  }
+
+  .left {
+    width: 40%;
+  }
+
+  .right {
+    width: 60%;
+  }
+
+  .stats-box {
+    font-size: 14px;
+  }
+
+  .journal-table th,
+  .journal-table td {
+    padding: 8px 10px;
+  }
+}
+
+/* =====================================================
+   Tablets portrait (900px and down)
+===================================================== */
+@media (max-width: 900px) {
+  .main {
+    flex-direction: column;
+    padding: 22px 20px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .stats-box button {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+}
+
+/* =====================================================
+   Large phones (640px and down)
+===================================================== */
+@media (max-width: 640px) {
+  .main {
+    padding: 18px 16px;
+  }
+
+  .right h3,
+  .upload-section h3 {
+    font-size: 16px;
+  }
+
+  .stats-box {
+    margin-bottom: 32px;
+  }
+
+  .upload-section input,
+  .upload-section textarea {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .journal-table {
+    font-size: 12.5px;
+  }
+
+  .journal-table th {
+    font-size: 12px;
+  }
+}
+
+/* =====================================================
+   Small phones (480px and down)
+===================================================== */
+@media (max-width: 480px) {
+  .main {
+    padding: 16px 14px;
+  }
+
+  .stats-box {
+    font-size: 13px;
+  }
+
+  .upload-section button,
+  .journal-table button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .journal-table th,
+  .journal-table td {
+    padding: 7px 8px;
+  }
+
+  .delete-btn {
+    padding: 6px;
+  }
+}

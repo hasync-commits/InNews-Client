@@ -253,13 +253,75 @@
   overflow: hidden;
 }
 
-/* ===============================
-   Responsive
-================================ */
+
+/* =====================================================
+   Extra-large screens (1440px and up)
+===================================================== */
+@media (min-width: 1440px) {
+  .news-page {
+    max-width: 1360px;
+  }
+
+  .featured-title {
+    font-size: 1.15rem;
+  }
+
+  .news-title {
+    font-size: 1rem;
+  }
+}
+
+/* =====================================================
+   Large laptops (1280px and down)
+===================================================== */
+@media (max-width: 1280px) {
+  .image-wrap img {
+    height: 260px;
+  }
+
+  .thumb img {
+    width: 150px;
+    height: 105px;
+  }
+}
+
+/* =====================================================
+   Tablets landscape (1024px and down)
+===================================================== */
+@media (max-width: 1024px) {
+  .news-list {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-grid {
+    gap: 1.4rem;
+  }
+
+  .news-row {
+    gap: 0.85rem;
+  }
+
+  .featured-title {
+    font-size: 1rem;
+  }
+}
+
+/* =====================================================
+   Tablets portrait (768px and down)
+===================================================== */
 @media (max-width: 768px) {
+  .news-page {
+    padding: 1.5rem 1rem 3rem;
+  }
+
   .featured-grid,
   .news-grid {
     grid-template-columns: 1fr;
+  }
+
+  .news-row {
+    flex-direction: column;
+    padding-bottom: 1.2rem;
   }
 
   .thumb img {
@@ -267,7 +329,65 @@
     height: 180px;
   }
 
-  .news-row {
-    flex-direction: column;
+  .image-wrap img {
+    height: 220px;
+  }
+
+  .news-card.featured .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* =====================================================
+   Large phones (640px and down)
+===================================================== */
+@media (max-width: 640px) {
+  .status {
+    font-size: 0.8rem;
+  }
+
+  .featured-title {
+    font-size: 0.95rem;
+  }
+
+  .news-title {
+    font-size: 0.9rem;
+  }
+
+  .news-desc,
+  .card-description {
+    font-size: 0.82rem;
+  }
+
+  .read-more {
+    font-size: 0.7rem;
+  }
+}
+
+/* =====================================================
+   Small phones (480px and down)
+===================================================== */
+@media (max-width: 480px) {
+  .news-page {
+    padding: 1.25rem 0.85rem 2.5rem;
+  }
+
+  .image-wrap img,
+  .thumb img {
+    height: 160px;
+  }
+
+  .featured-title {
+    font-size: 0.9rem;
+    line-height: 1.25;
+  }
+
+  .news-title {
+    font-size: 0.88rem;
+  }
+
+  .card-meta,
+  .news-meta {
+    font-size: 0.68rem;
   }
 }

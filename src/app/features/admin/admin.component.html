@@ -52,7 +52,7 @@
 
     <table class="journal-table">
       <thead>
-        <tr>
+        <tr style="padding-left: 5%;">
           <th>Title</th>
           <th>Description</th>
           <th>Published At</th>
@@ -68,13 +68,14 @@
           <td>{{ formatDate(journal.publishedAt) }}</td>
           <td>{{ journal.hide ? 'Hidden' : 'Visible' }}</td>
           <td>
-            <button (click)="viewPdf(journal.pdfUrl)">View</button>
+            <button (click)="viewPdf(journal.pdfUrl)" style="background-color: rgb(52, 130, 255);">View</button>
           </td>
           <td>
-    <button (click)="toggleHide(journal)">
+    <button (click)="toggleHide(journal)" >
     {{ journal.hide ? 'Unhide' : 'Hide' }}
   </button>
-  <button (click)="deleteJournal(journal._id)">Delete</button>
+  <button (click)="deleteJournal(journal._id)" style="background-color: rgb(255, 0, 0); margin-left: 2%;">
+    Delete</button>
 </td>
 
         </tr>
